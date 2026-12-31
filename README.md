@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+# HEAD
 # Number Extractor and Summation
 
 ## About
